@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Données brutes (> 50 Mo) : non versionnées
+data/raw/*
+!data/raw/.gitkeep
