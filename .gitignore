@@ -10,3 +10,5 @@ Thumbs.db
 # Données brutes (> 50 Mo) : non versionnées
 data/raw/*
 !data/raw/.gitkeep
+
+.vscode/
