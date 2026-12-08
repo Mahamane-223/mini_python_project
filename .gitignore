@@ -12,3 +12,7 @@ data/raw/*
 !data/raw/.gitkeep
 
 .vscode/
+
+# Données nettoyées : régénérées par notebooks/02_nettoyage.ipynb
+data/processed/*
+!data/processed/.gitkeep
